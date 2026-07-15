@@ -1,0 +1,33 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ele{
+    height: 40px;
+    width: 90%;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 50px;
+    margin-top: 10px;
+    position: sticky;
+    margin-left: 5%;
+    top:0;
+    border-radius: 10px;
+    /* padding-top: 10px;
+    border-radius: 12px;
+    padding-right: 15px;
+    padding-right: 10px;
+    padding-bottom: 10px; */
+    /* padding-left: 20px; */
+    /* z-index: 100px; */
+}
+.content{
+    margin-top: 100px;
+    padding: 30px;
+}
